@@ -12,7 +12,7 @@ LPFX是受到[LabelPlus](https://noodlefighter.com/label_plus/)（以下简称LP
 <!-- 如何使用 -->
 ## 如何使用
 
-LPFX的功能基于LP的功能开发，支持LP的所有功能，并在此基础上拥有许多改进以及新特性，例如：可拖动的Label、增强的翻译文件格式和更好的快捷短语。请移步相关页面查看详细内容。
+LPFX的功能基于LP的功能开发，支持LP的所有功能，并在此基础上拥有许多改进以及新特性，例如：可拖动的Label、增强的翻译文件格式和更好的快捷短语。请移步[相关页面](https://github.com/Meodinger/LabelPlusFX/wiki/Usage)查看详细内容。
 
 
 <!-- 协助开发 -->
