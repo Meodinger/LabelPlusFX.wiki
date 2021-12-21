@@ -5,7 +5,7 @@
 
 ### 初始时窗口
 
-![window.png](https://s2.loli.net/2021/12/21/6VatSmeBp71NMFl.png)
+![window_labeled.png](https://s2.loli.net/2021/12/21/QFYBr2jWKbS3JU9.png)
 
 1. 菜单
 2. 图片查看区
