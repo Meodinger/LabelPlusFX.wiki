@@ -26,6 +26,7 @@
  - 当区域边框发蓝光时代表该区域被选中（图中翻译树状图被选中）
 
 
+
 ## 菜单
 
 ### 文件
@@ -61,7 +62,8 @@
  - **崩溃（调试用）** - （调试用）主动触发崩溃。
 
 
-## 图片查看区功能
+
+## 图片查看区
 
 ![ImageView_InputMode.png](https://s2.loli.net/2021/12/21/PE9zNJvQAuhd8fK.png)
 
@@ -92,3 +94,24 @@
 ![ImageView_LabelMode_OnSpace.png](https://s2.loli.net/2021/12/21/Hd6CrYG2V4LpKnm.png)
 
 ![ImageView_LabelMode_OnLabel.png](https://s2.loli.net/2021/12/21/HZDBLYlabyjghf9.png)
+
+
+
+## Label浏览区
+
+### 顺序浏览模式
+
+ - 鼠标左键单击Label - 加载该Label文本;
+ - 鼠标左键双击Label - 在图片查看区中居中该Label；
+ - 鼠标右键单击Label - 显示菜单：移动该Label到其他分组、删除该Label；
+
+### 分组浏览模式
+
+- 鼠标左键单击Label - 加载该Label文本;
+- 鼠标左键双击Label - 在图片查看区中居中该Label；
+- 鼠标右键单击Label - 显示菜单：移动该Label到其他分组、删除该Label；
+
+ - 鼠标左键单击分组 - 更改当前分组为该分组；
+ - 鼠标右键单击分组 - 显示菜单：重命名分组、修改颜色、删除分组；
+
+ - 鼠标右键单击图片 - 显示菜单：添加分组；
