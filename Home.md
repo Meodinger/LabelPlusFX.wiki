@@ -22,4 +22,5 @@ LPFX是我（Meodinger Wang）所开发的项目中最大的一个（虽然只�
 
 ## 其他
 
-参考：[LabelPlus帮助文档](https://labelplus.gitbook.io/labelplus_help/)
+ - [常见问题](https://github.com/Meodinger/LabelPlusFX/wiki/FAQs)
+ - 参考：[LabelPlus帮助文档](https://labelplus.gitbook.io/labelplus_help/)
