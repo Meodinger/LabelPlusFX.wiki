@@ -122,4 +122,4 @@
  - 使用`Ctrl/Meta+左/右箭头`来快速切换当前图片，图片会循环显示；
  - 使用`Ctrl/Meta+Enter`来切换到下一个条目，当有下一个Label时会切换到下一个Label，当当前Label为此页最后一个Label时切换到下一张图片；
  - 使用`Ctrl/Meta+Shift+Enter`回滚`Ctrl/Meta+Enter`操作；
- - 使用`Alt/Meta+滚轮`更改字体大小；
+ - 使用`Ctrl/Alt/Meta+滚轮`更改字体大小；
